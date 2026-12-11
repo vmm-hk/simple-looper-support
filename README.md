@@ -12,7 +12,4 @@ Live: https://vmm-hk.github.io/simple-looper-support/lazy-slide/ and https://vmm
 Source of truth: `store/site/lazy-slide/` in the private game repo.
 
 ## Steamer Stack
-Support and privacy page for Steamer Stack (iOS game).
-Live: https://vmm-hk.github.io/simple-looper-support/steamer-stack/ and https://vmm-hk.github.io/simple-looper-support/steamer-stack/privacy/
-
-Source of truth: `store/site/steamer-stack/` in the private game repo.
+Moved to https://vmm-hk.github.io/games/steamer-stack/ (repo vmm-hk/games). The old paths here redirect.
